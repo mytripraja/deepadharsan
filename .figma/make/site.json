@@ -1,0 +1,10 @@
+{
+  "description": "A redesigned website that presents Deepadharsan’s offerings and information in a clear, engaging experience for visitors.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
