@@ -91,6 +91,7 @@
 
 @media (max-width: 479px) {
   .hero-title {
+    width: 100%;
     overflow-wrap: normal;
     word-break: keep-all;
   }

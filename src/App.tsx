@@ -66,7 +66,7 @@ export default function App() {
   return (
     <div className="min-h-screen overflow-hidden bg-[#f2f0e9] text-[#171915]">
       <header className="fixed inset-x-0 top-0 z-50 border-b border-black/10 bg-[#f2f0e9]/90 backdrop-blur-xl">
-        <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-4 sm:px-5 md:h-[76px] md:px-10 lg:px-16">
+        <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-5 md:h-[76px] md:px-10 lg:px-16">
           <a href="#top" className="group flex items-center gap-3" onClick={closeMenu}>
             <span className="flex size-9 items-center justify-center rounded-full bg-[#171915] text-xs font-semibold text-white transition-transform group-hover:rotate-12">
               DR
@@ -110,14 +110,14 @@ export default function App() {
       </header>
 
       <main id="top">
-        <section className="relative mx-auto flex min-h-[760px] max-w-[1440px] flex-col justify-end px-4 pb-8 pt-28 sm:min-h-[820px] sm:px-5 sm:pb-12 md:min-h-screen md:px-10 md:pb-16 md:pt-36 lg:px-16">
+        <section className="relative mx-auto flex min-h-[100svh] max-w-[1440px] flex-col justify-center px-5 pb-8 pt-24 sm:min-h-[820px] sm:justify-end sm:pb-12 md:min-h-screen md:px-10 md:pb-16 md:pt-36 lg:px-16">
           <div className="pointer-events-none absolute right-[-45%] top-20 size-[420px] rounded-full bg-[#d3ff43]/55 blur-[100px] sm:right-[-15%] sm:size-[520px] md:right-[-5%] md:size-[700px] md:blur-[120px]" />
           <div className="relative w-full">
-            <div className="mb-10 flex flex-col gap-5 sm:mb-12 md:mb-16 md:flex-row md:items-end md:justify-between">
-              <p className="max-w-sm text-base leading-relaxed text-black/60">
+            <div className="mb-8 flex flex-col gap-5 sm:mb-12 md:mb-16 md:flex-row md:items-end md:justify-between">
+              <p className="order-2 max-w-sm text-[0.95rem] leading-relaxed text-black/60 sm:order-1 sm:text-base">
                 Strategic account manager turning client relationships, analytics, and marketing insight into measurable business growth.
               </p>
-              <div className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em]">
+              <div className="order-1 flex items-center gap-3 text-[0.65rem] font-semibold uppercase tracking-[0.16em] sm:order-2 sm:text-xs">
                 <span className="relative flex size-2">
                   <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#587b62] opacity-60" />
                   <span className="relative inline-flex size-2 rounded-full bg-[#587b62]" />
@@ -126,13 +126,13 @@ export default function App() {
               </div>
             </div>
 
-            <h1 className="hero-title text-[20vw] font-medium uppercase leading-[0.78] tracking-[-0.075em] min-[480px]:text-[17vw] sm:text-[15vw] md:text-[12.5vw] md:tracking-[-0.085em] lg:text-[10.8rem]">
+            <h1 className="hero-title text-[15.25vw] font-medium uppercase leading-[0.82] tracking-[-0.06em] sm:text-[15vw] sm:leading-[0.78] sm:tracking-[-0.075em] md:text-[12.5vw] md:tracking-[-0.085em] lg:text-[10.8rem]">
               <span className="block">Clarity</span>
-              <span className="ml-[3vw] block text-[#587b62] sm:ml-[8vw] md:ml-[14vw]">creates</span>
+              <span className="block text-[#587b62] sm:ml-[8vw] md:ml-[14vw]">creates</span>
               <span className="block">momentum.</span>
             </h1>
 
-            <div className="mt-10 flex flex-col gap-5 border-t border-black/15 pt-5 sm:mt-12 sm:flex-row sm:items-center sm:justify-between md:mt-16 md:pt-6">
+            <div className="mt-8 flex flex-col gap-5 border-t border-black/15 pt-5 sm:mt-12 sm:flex-row sm:items-center sm:justify-between md:mt-16 md:pt-6">
               <p className="font-display text-base tracking-[-0.03em] sm:text-xl">Account Management · Analytics · Strategy</p>
               <a href="#about" className="inline-flex items-center gap-3 text-sm font-semibold">
                 Explore my work
@@ -145,7 +145,7 @@ export default function App() {
         </section>
 
         <section id="about" className="bg-[#171915] text-white">
-          <div className="mx-auto grid max-w-[1440px] gap-10 px-4 py-20 sm:px-5 sm:py-24 md:px-10 md:py-32 lg:grid-cols-[0.8fr_2fr] lg:px-16 lg:py-40">
+          <div className="mx-auto grid max-w-[1440px] gap-10 px-5 py-20 sm:py-24 md:px-10 md:py-32 lg:grid-cols-[0.8fr_2fr] lg:px-16 lg:py-40">
             <div>
               <p className="section-label text-white/45">About / 01</p>
               <div className="mt-10 hidden h-32 w-px bg-white/20 lg:block" />
@@ -173,7 +173,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="expertise" className="mx-auto max-w-[1440px] px-4 py-20 sm:px-5 sm:py-24 md:px-10 md:py-32 lg:px-16 lg:py-40">
+        <section id="expertise" className="mx-auto max-w-[1440px] px-5 py-20 sm:py-24 md:px-10 md:py-32 lg:px-16 lg:py-40">
           <div className="mb-12 flex flex-col gap-6 sm:mb-16 sm:gap-8 md:flex-row md:items-end md:justify-between">
             <div>
               <p className="section-label">Expertise / 02</p>
@@ -205,7 +205,7 @@ export default function App() {
         </section>
 
         <section className="bg-[#d3ff43]">
-          <div className="mx-auto max-w-[1440px] px-4 py-16 sm:px-5 sm:py-20 md:px-10 md:py-24 lg:px-16">
+          <div className="mx-auto max-w-[1440px] px-5 py-16 sm:py-20 md:px-10 md:py-24 lg:px-16">
             <p className="section-label">Core strengths</p>
             <div className="mt-8 grid grid-cols-1 gap-px bg-black/20 min-[420px]:grid-cols-2 sm:mt-10 md:grid-cols-4">
               {outcomes.map((item) => (
@@ -218,7 +218,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="experience" className="mx-auto max-w-[1440px] px-4 py-20 sm:px-5 sm:py-24 md:px-10 md:py-32 lg:px-16 lg:py-40">
+        <section id="experience" className="mx-auto max-w-[1440px] px-5 py-20 sm:py-24 md:px-10 md:py-32 lg:px-16 lg:py-40">
           <div className="grid gap-10 sm:gap-14 lg:grid-cols-[0.8fr_2fr]">
             <div>
               <p className="section-label">Experience / 03</p>
@@ -240,7 +240,7 @@ export default function App() {
         </section>
 
         <section id="contact" className="bg-[#344c3d] text-white">
-          <div className="mx-auto max-w-[1440px] px-4 pb-7 pt-20 sm:px-5 sm:pb-8 sm:pt-24 md:px-10 md:pt-32 lg:px-16 lg:pt-40">
+          <div className="mx-auto max-w-[1440px] px-5 pb-7 pt-20 sm:pb-8 sm:pt-24 md:px-10 md:pt-32 lg:px-16 lg:pt-40">
             <p className="section-label text-white/50">Contact / 04</p>
             <div className="mt-7 flex flex-col gap-10 border-b border-white/20 pb-16 sm:mt-8 sm:gap-12 sm:pb-20 md:pb-28">
               <h2 className="max-w-5xl text-[3.15rem] font-medium leading-[0.94] tracking-[-0.065em] sm:text-8xl lg:text-[8.5rem]">
@@ -248,10 +248,10 @@ export default function App() {
               </h2>
               <a
                 href="mailto:contactdeepadharsan@gmail.com"
-                className="group flex max-w-full items-center gap-2 break-all border-b border-[#d3ff43] pb-2 text-[0.82rem] text-[#d3ff43] min-[380px]:text-sm sm:w-fit sm:gap-3 sm:text-2xl"
+                className="group flex max-w-full items-center gap-2 border-b border-[#d3ff43] pb-2 text-sm text-[#d3ff43] sm:w-fit sm:gap-3 sm:text-2xl"
               >
                 contactdeepadharsan@gmail.com
-                <span className="transition-transform group-hover:-translate-y-1 group-hover:translate-x-1"><ArrowUpRight size={24} /></span>
+                <span className="shrink-0 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1"><ArrowUpRight size={20} /></span>
               </a>
             </div>
 
