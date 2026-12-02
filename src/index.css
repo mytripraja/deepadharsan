@@ -88,3 +88,14 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+@media (max-width: 479px) {
+  .hero-title {
+    overflow-wrap: normal;
+    word-break: keep-all;
+  }
+
+  .capability-row h3 {
+    font-size: 1.75rem;
+  }
+}
